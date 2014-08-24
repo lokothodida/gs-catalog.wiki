@@ -15,4 +15,4 @@ Welcome to the *GetSimple CMS Catalog Plugin* wiki!
 * [API](API)
 
 ## Changelog
-* [0.1](Changelog#)
+* 0.1
