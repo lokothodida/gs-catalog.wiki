@@ -1,3 +1,12 @@
-to be added
+`[to be added]`
 
-## Custom templates
+# Categories
+## Displaying categories outside of the catalog
+
+# Products
+## Custom product templates
+
+## Displaying products outside of the catalog
+
+# Cart
+
