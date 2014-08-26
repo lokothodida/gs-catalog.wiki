@@ -18,12 +18,14 @@ You may want to display a list of the categories your catalog has, but outside o
 $categories = catalog_get_categories();
 
 // loop through each category and display the desired information
-
+foreach ($categories as $category) {
+  /* display desired information */
+}
 ```
 
 So if you wanted to show it inside of your GetSimple menu, you could do something like the following:
 
-```php
+```phtml
 <?php
   // get the categories
   $categories = catalog_get_categories();
@@ -46,6 +48,7 @@ So if you wanted to show it inside of your GetSimple menu, you could do somethin
   </li>
 </ul>
 ```
+See the [API](API#displaying-categories) for further usage.
 
 # Products
 ## Custom fields
