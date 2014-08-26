@@ -67,11 +67,25 @@ The default fields available for your products may not be sufficient. You are ab
 
 To add a field, simply click the *+* link. To remove a field, click the *-* link. Below are the settings:
 
-`[settings]`
+property | description
+---|---
+`name` | name of the field (in slug form)
+`label` | Label given to field in Admin panel
+`type` | type of field (full list below)
+`index` | whether or not the product is indexed by *i18n Search* (and hence shows up in its search results)
+`default` | default data for this field
 
 You have the following field types available:
 
-`[field types]`
+type | in version | description
+---|:---:|---
+`text` | `0.1+` | regular input field
+`number` | `0.1+` | numeric input field
+`date` | --- | datepicker field
+`image` | --- | select an image from the `/data/uploads` directory of your GetSimple installation
+`textarea` | `0.1+` | regular textarea
+`wysiwyg` | `0.1+` | A WYSIWYG editor for editing HTML content (like the normal page editor)
+`codeeditor` | `0.1+` | A code editor with syntax highlighting for editing code-based content (like the theme editor)
 
 A number of field names are reserved because they are used for certain functions (now or in the future). Do not use the below field names:
 * `url`
