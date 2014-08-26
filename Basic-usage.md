@@ -1,9 +1,11 @@
-to be added
+# Managing the catalog
+[to be added]
 
-## Creating Catagories
+## Categories
 
-## Adding Items
+## Products
 
-## Managing the catalog
+## Options
 
-## Displaying the catalog
+# Displaying the catalog
+[to be added]
