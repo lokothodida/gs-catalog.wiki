@@ -58,7 +58,7 @@ Get a field from a category. Returns a `String` corresponding to the field's dat
 ---|:---:|:---:|---
 `$field` | `String` |  | Field id for the category. Available fields are `id`, `url`, `[to be added]`.
 
-### Example
+#### Example
 ```php
 // display links to categories
 $categories = catalog_get_categories(/* */);
@@ -133,7 +133,7 @@ Get a field from a product. Returns a `String` corresponding to the field's data
 ---|:---:|:---:|---
 `$field` | `String` |  | Field id for the product. Fields are defined by the admin in the **Options** ->  **Custom Fields**. *Note*: the name `url` is a reserved field name, so do not name a custom field `url`.
 
-### Example
+#### Example
 ```php
 echo 'Price: £' + $product->getField('price'); // e.g. "Price: £20.00"
 ```
@@ -145,7 +145,7 @@ $product->getCategories()
 
 Get an `Array` of categories that the product belongs (category methods defined [here](#displaying-categories)).
 
-### Example
+#### Example
 ```php
 foreach ($product->getCategories() as $category) {
   /* display category information */
