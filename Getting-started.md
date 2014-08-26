@@ -4,7 +4,7 @@
 3. From the GetSimple Administration Panel, go to **Plugins** and enable the **Catalog** plugin. You will then get a **Catalog** tab in your Admin Panel.
 
 ## Configuration
-### Slug
+### Landing page
 By default, the slug/url for accessing the catalog from the front end is simply `catalog` (e.g. `yoursite/catalog` (with pretty URLs enabled) or `yoursite/index.php?id=catalog`). For you to change this, go to the **Catalog** tab and change the `Page Slug (URL)`.
 
 `[screenshot]`
