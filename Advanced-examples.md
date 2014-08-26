@@ -3,10 +3,18 @@
 All options can be found in the Administration Panel by clicking on the **Catalog** tab. The full API of available methods can be found [here](API).
 
 `[screenshot]`
-
+* [General](#general)
 * [Categories](#categories)
 * [Products](#products)
 * [Cart](#cart)
+
+# General
+## Styling
+You can modify the CSS of the catalog by going to **Options**, clicking *TEMPLATES* and going to *Header*.
+
+`[screenshot]`
+
+Within the `<style>` tags you can define your stylesheet. There is no set CSS template that you must follow, because you can define the markup for your catalog products yourself. The CSS in this section will affect all pages *inside* of the catalog.
 
 # Categories
 ## Displaying categories outside of the catalog
@@ -74,6 +82,21 @@ A number of field names are reserved because they are used for certain functions
 
 ## Custom product templates
 
+If you want to modify the look of your products inside of the catalog, you can do so by navigating to **Options** and clicking *TEMPLATES*.
+
+`[screenshot]`
+
+The *Product* section affects how each individual product will be output on their own page, and the *Categories* section affects how each product will be shown when inside of a category.
+
+```php
+// sample product code
+```
+
+```php
+// sample categories code
+```
+
+See the [API](API#displaying-products) for full documentation on the methods available.
 
 ## Displaying products outside of the catalog
 
@@ -100,9 +123,9 @@ $products = catalog_get_products(array(
 foreach ($products as $product) {
   /* display relevant information */
 }
-
 ```
 
 See the [API](API#displaying-products) for further usage.
 
 # Cart
+`[to be added]`
