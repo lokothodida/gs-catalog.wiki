@@ -1,0 +1,1 @@
+[Home](//github.com/lokothodida/gs-catalog/wiki/) | [GetSimple Wiki](http://get-simple.info/wiki/) | [API](API) | [Changelog](Changelog)
