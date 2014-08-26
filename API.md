@@ -11,29 +11,143 @@ If you see a method in the source code that is not documented here, please refra
   * [Getting products](#getting-products)
   * [Displaying products](#displaying-products)
 
-## General
+# General
 ### Showing the catalog
 ```php
 catalog_show()
 ```
 
-## Categories
-### Getting categories
+# Categories
+## Getting categories
 ```php
-catalog_get_categories([$order, ])
+catalog_get_categories([$sortBy, $ascDesc])
 ```
+
+Returns an `Array` of `CatalogCategory` objects.
+
 @param | type | optional | description
 ---|:---:|:---:|---
-`$order` | `String` | true |
+`$sortBy` | `String` | true | Field to order the categories by. `[to be added]`
+`$ascDesc` | `String` | true | Ascending/descending order for `$sortBy`; either `asc` or `desc`
 
-## Products
-### Getting products
+### Example
+
 ```php
-catalog_get_products($category [, $order])
+// get categories sorted by name ascending
+$categories = catalog_get_categories('name', 'asc');
 ```
+
+## Getting an individual category
+```php
+catalog_get_category($id)
+```
+
+Get an individual category. Returns a `CatalogCategory` object.
+
+## Displaying categories
+The `catalog_get_categories()` and `catalog_get_category()` methods provide category objects that can be used for displaying specific information about a category. Below are the available methods for an individual category object.
+
+### getField()
+```php
+$category->getField($field)
+```
+
+Get a field from a category. Returns a `String` corresponding to the field's data if the field exists, and `NULL` if it does not.
+
 @param | type | optional | description
 ---|:---:|:---:|---
-`$category` | `String` |  | category id/slug
-`$order` | `String` | true |
+`$field` | `String` |  | Field id for the category. Available fields are `id`, `url`, `[to be added]`.
 
-## 
+### Example
+```php
+// display links to categories
+$categories = catalog_get_categories(/* */);
+
+echo '<ul>';
+
+foreach ($categories as $category) {
+  echo '<li><a href="' . $category->getField('url') . '">' . $category->getField('name') . '</a></li>';
+}
+
+echo '</ul>';
+```
+
+# Products
+## Getting products
+```php
+catalog_get_products($options)
+```
+
+Returns an `Array` of `CatalogProduct` objects.
+
+@param | type | optional | description
+---|:---:|:---:|---
+`$options` | `Array` | true | Further options for configuring the products; default `array()`
+
+@options | type | optional | description
+---|:---:|:---:|---
+`category` | `String` | true | Category slug; if left empty, all categories will be searched
+`sortBy` | `String` | true | Field to sort products by
+`ascDesc` | `String` | true | Ascending/descending order for `sortBy`; either `asc` or `desc`; default `asc`
+`max` | `Integer` | true | Maximum number of products to show; if left empty, all products will be shown
+
+### Example
+```php
+// get the 5 newest products in your catalog
+$options = array(
+  'sortBy' => 'date',
+  'ascDesc' => 'desc',
+  'max' => 5
+);
+
+$products = catalog_get_products($options);
+```
+
+## Getting an individual product
+```php
+catalog_get_product($id)
+```
+
+Get an individual product. Returns a `CatalogProduct` object.
+
+@params | type | optional | description
+---|:---:|:---:|---
+`$id` | `String` |  | Product id
+
+### Example
+```php
+$product = catalog_get_product(/* product id */);
+```
+
+## Displaying products
+The `catalog_get_products()` and `catalog_get_product()` methods provide product objects that can be used for displaying specific information about a product. Below are the available methods for an individual product object.
+
+### getField()
+```php
+$product->getField($field)
+```
+
+Get a field from a product. Returns a `String` corresponding to the field's data if the field exists, and `NULL` if it does not.
+
+@param | type | optional | description
+---|:---:|:---:|---
+`$field` | `String` |  | Field id for the product. Fields are defined by the admin in the **Options** ->  **Custom Fields**. *Note*: the name `url` is a reserved field name, so do not name a custom field `url`.
+
+### Example
+```php
+echo 'Price: £' + $product->getField('price'); // e.g. "Price: £20.00"
+```
+
+### getCategories()
+```php
+$product->getCategories()
+```
+
+Get an `Array` of categories that the product belongs (category methods defined [here](#displaying-categories)).
+
+### Example
+```php
+foreach ($product->getCategories() as $category) {
+  /* display category information */
+}
+```
