@@ -40,6 +40,10 @@ catalog_get_category($id)
 
 Get an individual category. Returns a `CatalogCategory` object.
 
+@param | type | optional | description
+---|:---:|:---:|---
+`$id` | `String` |  | ID for the category (can be seen in administration panel)
+
 ## Displaying categories
 The `catalog_get_categories()` and `catalog_get_category()` methods provide category objects that can be used for displaying specific information about a category. Below are the available methods for an individual category object.
 
