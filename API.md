@@ -87,16 +87,17 @@ Returns an `Array` of `CatalogProduct` objects.
 @options | type | optional | description
 ---|:---:|:---:|---
 `category` | `String` | true | Category slug; if left empty, all categories will be searched
-`sortBy` | `String` | true | Field to sort products by
-`ascDesc` | `String` | true | Ascending/descending order for `sortBy`; either `asc` or `desc`; default `asc`
-`max` | `Integer` | true | Maximum number of products to show; if left empty, all products will be shown
+`order` | `Array` | true | Key => Value mapping of field to sort by and the order (example below)
+`max` | `Integer` | true | Maximum number of products to show (leave empty to show all)
 
 ### Example
 ```php
 // get the 5 newest products in your catalog
 $options = array(
-  'sortBy' => 'date',
-  'ascDesc' => 'desc',
+  'order' => array(
+    'credate' => 'desc',
+    // any other fields to sort by ...
+  ),
   'max' => 5
 );
 
