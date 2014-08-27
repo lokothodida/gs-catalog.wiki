@@ -23,14 +23,14 @@ Returns an `Array` of `CatalogCategory` objects.
 
 @param | type | optional | description
 ---|:---:|:---:|---
-`$sortBy` | `String` | true | Field to order the categories by. `[to be added]`
+`$sortBy` | `String` | true | Field to order the categories by; either `title`, `id`, `category` or `description`; default is the same as the order shown in administration panel
 `$ascDesc` | `String` | true | Ascending/descending order for `$sortBy`; either `asc` or `desc`
 
 ### Example
 
 ```php
-// get categories sorted by name ascending
-$categories = catalog_get_categories('name', 'asc');
+// get categories sorted by ascending title
+$categories = catalog_get_categories('title', 'asc');
 ```
 
 ## Getting an individual category
