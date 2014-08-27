@@ -12,10 +12,6 @@ If you see a method in the source code that is not documented here, please refra
   * [Displaying products](#displaying-products)
 
 # General
-### Showing the catalog
-```php
-catalog_show()
-```
 
 # Categories
 ## Getting categories
