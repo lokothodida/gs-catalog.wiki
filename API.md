@@ -66,7 +66,7 @@ $categories = catalog_get_categories(/* */);
 echo '<ul>';
 
 foreach ($categories as $category) {
-  echo '<li><a href="' . $category->getField('url') . '">' . $category->getField('name') . '</a></li>';
+  echo '<li><a href="' . $category->getField('url') . '">' . $category->getField('title') . '</a></li>';
 }
 
 echo '</ul>';
