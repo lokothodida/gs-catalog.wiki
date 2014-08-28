@@ -1,6 +1,6 @@
 Welcome to the *GetSimple CMS Catalog Plugin* wiki!
 
-**Current Version**: `0.1`
+**Current Version**: `0.2` ([changelog](//github.com/lokothodida/gs-catalog/releases))
 
 ## Contributing
 * [Opening issues](Opening issues)
@@ -13,6 +13,3 @@ Welcome to the *GetSimple CMS Catalog Plugin* wiki!
 
 ## API documentation
 * [API](API)
-
-## Changelog
-* 0.1
