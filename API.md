@@ -14,9 +14,20 @@ If you see a method in the source code that is not documented here, please refra
 # General
 
 # Categories
+## Get a category's url
+```php
+catalog_get_category_url($slug)
+```
+
+Returns a given category's url.
+
+@param | type | optional | description
+---|:---:|:---:|---
+`$slug` | `String` | false | Slug of the desired category
+
 ## Getting categories
 ```php
-catalog_get_categories([$sortBy, $ascDesc])
+catalog_get_categories()
 ```
 
 Returns an `Array` of `CatalogCategory` objects.
@@ -35,28 +46,28 @@ $categories = catalog_get_categories('title', 'asc');
 
 ## Getting an individual category
 ```php
-catalog_get_category($id)
+catalog_get_category($slug)
 ```
 
 Get an individual category. Returns a `CatalogCategory` object.
 
 @param | type | optional | description
 ---|:---:|:---:|---
-`$id` | `String` |  | ID for the category (can be seen in administration panel)
+`$slug` | `String` |  | ID for the category (can be seen in administration panel)
 
 ## Displaying categories
 The `catalog_get_categories()` and `catalog_get_category()` methods provide category objects that can be used for displaying specific information about a category. Below are the available methods for an individual category object.
 
-### getField()
+### get()
 ```php
-$category->getField($field)
+$category->get($field)
 ```
 
 Get a field from a category. Returns a `String` corresponding to the field's data if the field exists, and `NULL` if it does not.
 
 @param | type | optional | description
 ---|:---:|:---:|---
-`$field` | `String` |  | Field id for the category. Available fields are `id`, `url`, `[to be added]`.
+`$field` | `String` |  | Field id for the category. Available fields are `slug`, `url`, `image` and `description`.
 
 #### Example
 ```php
@@ -66,7 +77,7 @@ $categories = catalog_get_categories(/* */);
 echo '<ul>';
 
 foreach ($categories as $category) {
-  echo '<li><a href="' . $category->getField('url') . '">' . $category->getField('title') . '</a></li>';
+  echo '<li><a href="' . $category->get('url') . '">' . $category->getField('title') . '</a></li>';
 }
 
 echo '</ul>';
