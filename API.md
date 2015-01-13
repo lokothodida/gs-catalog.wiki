@@ -1,6 +1,8 @@
 # Index
 This API exists to document all of the (stable) available PHP functions/methods for a GetSimple site admin. These methods can be used for a greater degree of flexibility in configuring and displaying your catalog.
 
+# This API is for v0.4~
+
 If you see a method in the source code that is not documented here, please refrain from using it in your code. Undocumented methods are subject to change.
 
 * [General](#general)
@@ -12,6 +14,26 @@ If you see a method in the source code that is not documented here, please refra
   * [Displaying products](#displaying-products)
 
 # General
+## Get the URL of the catalog
+```php
+catalog_get_url()
+```
+
+Returns URL path of the catalog.
+
+## Get the current page type
+```php
+catalog_get_page_type()
+```
+
+Returns current type of page (`home`, `category`, `product`, `search`).
+
+## Get the current (catalog) page slug
+```php
+catalog_get_page_slug()
+```
+
+Returns current slug from within the catalog. If it is a category or product, it returns the respective slug of that item.
 
 # Categories
 ## Get a category's url
