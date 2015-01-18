@@ -3,6 +3,8 @@
 2. Upload the above files to your `/plugins` folder of your GetSimple installation.
 3. From the GetSimple Administration Panel, go to **Plugins** and enable the **Catalog** plugin. You will then get a **Catalog** tab in your Admin Panel.
 
+![viewcatalogadmin](https://cloud.githubusercontent.com/assets/4363863/5792879/ce1ed2c8-9f24-11e4-9d32-e93402947979.png)
+
 ## Configuration
 ### Landing page
 By default, the slug/url for accessing the catalog from the front end is simply `catalog` (e.g. `yoursite/catalog` (with pretty URLs enabled) or `yoursite/index.php?id=catalog`). For you to change this, go to the **Catalog** tab and change the `Page Slug (URL)`.
@@ -14,7 +16,9 @@ Note that if you create a page with the same slug, that page's content will take
 ### Adding categories
 Go to the **Categories** link on the side panel to open up the **Categories** page. Click the *Create* button to create a new catagory, and fill in the relevant details.
 
-`[screenshot]`
+![viewcategories](https://cloud.githubusercontent.com/assets/4363863/5792869/7e54029a-9f24-11e4-990c-7e915db1a6e3.png)
+
+![createcategory](https://cloud.githubusercontent.com/assets/4363863/5792884/191d2e46-9f25-11e4-9aa3-a2ce0ba37d94.png)
 
 ### Adding products
 Go to the **Products** link on the side panel to open up the **Products** page. Click the *Create* button to add a new product, and fill in the relevant details.
