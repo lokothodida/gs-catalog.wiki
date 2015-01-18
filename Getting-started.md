@@ -23,7 +23,9 @@ Go to the **Categories** link on the side panel to open up the **Categories** pa
 ### Adding products
 Go to the **Products** link on the side panel to open up the **Products** page. Click the *Create* button to add a new product, and fill in the relevant details.
 
-`[screenshot]`
+![viewproducts](https://cloud.githubusercontent.com/assets/4363863/5792895/7f46586e-9f25-11e4-98cd-5bef4473f748.png)
+
+![createproduct](https://cloud.githubusercontent.com/assets/4363863/5792896/90fb873c-9f25-11e4-9926-6c86d2d0fd51.png)
 
 An item can be a member of 0 or more categories.
 
