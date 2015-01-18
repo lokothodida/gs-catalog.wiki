@@ -23,5 +23,22 @@ Go to the **Products** link on the side panel to open up the **Products** page. 
 
 An item can be a member of 0 or more categories.
 
-### Cart
+### Configure Settings
+#### Main
+#### Theme
+#### Fields
+#### Cart
 `[to be added]`
+
+## Viewing the catalog
+### Main page
+The main catalog can be publicly accessed by the link `[SITEURL]/[catalog-slug]`. A link to this page is available from the Overview section in the Catalog administration panel.
+
+### Categories
+Category links are of the form `[CATALOG-URL]/category/[category-slug]` (or `[CATALOG-URL]/category/[INT]` if slugs are disabled in the settings).
+
+### Products
+Product links are of the form `[CATALOG-URL]/product/[product-slug]` (or `[CATALOG-URL]/product/[INT]` if slugs are disabled in the settings).
+
+### Search
+The internal search (if enabled in settings) is available via `[CATALOG-URL]/search`.
